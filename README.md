@@ -100,7 +100,7 @@ npm test
 npm run test:e2e
 ```
 
-All 25 rule tests and 39 browser tests pass. The browser tests need Google Chrome, but no API key. [docs/TESTING.md](docs/TESTING.md) has the scores, including our first-run mistakes, and what we have not tested yet.
+All 28 rule tests and 41 browser tests pass. We also ran 30 labelled messages through the real AI. The browser tests need Google Chrome, but no API key. [docs/TESTING.md](docs/TESTING.md) has the scores, including the mistakes we found, and what we have not tested yet.
 
 ## Team Hack2skill
 

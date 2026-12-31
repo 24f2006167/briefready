@@ -2,6 +2,7 @@
 import { createServer } from "node:http";
 
 let last = null;
+const busy = new Set();
 
 const reply = (points, contradictions = []) => JSON.stringify({ points, contradictions });
 
@@ -16,9 +17,15 @@ createServer((req, res) => {
   req.on("data", (d) => (raw += d));
   req.on("end", () => {
     last = { url: req.url, body: JSON.parse(raw) };
+    // Google rejects length limits in the format, so the stand-in does too.
+    if (/minLength|maxLength|\$schema/.test(JSON.stringify(last.body.response_format))) return json(400, { error: { code: 400, message: "unsupported schema", status: "INVALID_ARGUMENT" } });
     const input = String(last.body.input);
     if (input.includes("[broken-ai]")) return json(500, { error: { code: 500, message: "broken", status: "INTERNAL" } });
     if (input.includes("[quota]")) return json(429, { error: { code: 429, message: "quota", status: "RESOURCE_EXHAUSTED" } });
+    if (input.includes("[busy-once]") && !busy.has(input)) {
+      busy.add(input);
+      return json(503, { error: { code: 503, message: "busy", status: "UNAVAILABLE" } });
+    }
     if (input.includes("[slow]")) return; // never answers
     let text = reply([]);
     if (input.includes("[not-json]")) text = "Sure! Here is your brief.";

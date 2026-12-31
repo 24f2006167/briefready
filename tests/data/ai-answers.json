@@ -1,0 +1,736 @@
+{
+ "fresh-1": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   },
+   {
+    "decision": "features",
+    "value": "browse sweets",
+    "quote": "browse sweets"
+   },
+   {
+    "decision": "features",
+    "value": "place orders for weddings",
+    "quote": "place orders for weddings"
+   },
+   {
+    "decision": "budget",
+    "value": "35000",
+    "quote": "35,000"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-2": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "internal tool to manage leave requests for 40 employees",
+    "quote": "an internal tool to manage leave requests for 40 employees"
+   },
+   {
+    "decision": "features",
+    "value": "HR approves each request",
+    "quote": "HR approves each request"
+   },
+   {
+    "decision": "features",
+    "value": "Should work on phones",
+    "quote": "Should work on phones"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-3": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "Website for a dance academy",
+    "quote": "Website for a dance academy."
+   },
+   {
+    "decision": "features",
+    "value": "Batch timings",
+    "quote": "Batch timings"
+   },
+   {
+    "decision": "features",
+    "value": "fees",
+    "quote": "fees"
+   },
+   {
+    "decision": "features",
+    "value": "enquiry form",
+    "quote": "enquiry form"
+   },
+   {
+    "decision": "style",
+    "value": "Colours pink and black",
+    "quote": "Colours pink and black"
+   },
+   {
+    "decision": "content",
+    "value": "We'll email the text next week",
+    "quote": "We'll email the text next week"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-4": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "app",
+    "quote": "app banwana hai"
+   },
+   {
+    "decision": "features",
+    "value": "Customer ghar se order kare",
+    "quote": "Customer ghar se order kare"
+   },
+   {
+    "decision": "payments",
+    "value": "cash on delivery",
+    "quote": "cash on delivery"
+   },
+   {
+    "decision": "budget",
+    "value": "50 hazaar tak",
+    "quote": "50 hazaar tak"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-5": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "blog",
+    "quote": "a blog"
+   },
+   {
+    "decision": "content",
+    "value": "I will write the posts myself",
+    "quote": "I will write the posts myself"
+   },
+   {
+    "decision": "hosting",
+    "value": "I already have a domain",
+    "quote": "I already have a domain"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-6": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "update our restaurant website",
+    "quote": "update our restaurant website"
+   },
+   {
+    "decision": "features",
+    "value": "The menu is old",
+    "quote": "The menu is old"
+   },
+   {
+    "decision": "features",
+    "value": "people can't reserve a table",
+    "quote": "people can't reserve a table"
+   },
+   {
+    "decision": "deadline",
+    "value": "before that please",
+    "quote": "before that please"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-7": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "event app for our college fest",
+    "quote": "event app for our college fest"
+   },
+   {
+    "decision": "features",
+    "value": "Schedule",
+    "quote": "Schedule"
+   },
+   {
+    "decision": "features",
+    "value": "map",
+    "quote": "map"
+   },
+   {
+    "decision": "features",
+    "value": "photo wall",
+    "quote": "photo wall"
+   },
+   {
+    "decision": "features",
+    "value": "tickets",
+    "quote": "tickets"
+   },
+   {
+    "decision": "deadline",
+    "value": "20 March",
+    "quote": "20 March"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-8": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "site for my CA practice",
+    "quote": "site for my CA practice"
+   },
+   {
+    "decision": "pages",
+    "value": "About, services, contact",
+    "quote": "About, services, contact"
+   },
+   {
+    "decision": "approvals",
+    "value": "My partner and I both sign off",
+    "quote": "My partner and I both sign off"
+   },
+   {
+    "decision": "deadline",
+    "value": "Friday",
+    "quote": "Friday"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-9": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "our own store",
+    "quote": "our own store"
+   },
+   {
+    "decision": "features",
+    "value": "We sell handmade bags",
+    "quote": "We sell handmade bags"
+   },
+   {
+    "decision": "payments",
+    "value": "Razorpay is ready",
+    "quote": "Razorpay is ready"
+   },
+   {
+    "decision": "content",
+    "value": "60 products with photos",
+    "quote": "60 products with photos"
+   }
+  ],
+  "contradictions": []
+ },
+ "fresh-10": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-1": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   },
+   {
+    "decision": "features",
+    "value": "see the class timetable",
+    "quote": "see the class timetable"
+   },
+   {
+    "decision": "features",
+    "value": "book a class",
+    "quote": "book a class"
+   },
+   {
+    "decision": "brand",
+    "value": "logo",
+    "quote": "logo"
+   },
+   {
+    "decision": "content",
+    "value": "photos",
+    "quote": "photos"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-3": {
+  "points": [],
+  "contradictions": []
+ },
+ "labelled-4": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "online shop for my mother's pickles",
+    "quote": "online shop for my mother's pickles"
+   },
+   {
+    "decision": "payments",
+    "value": "UPI",
+    "quote": "UPI"
+   },
+   {
+    "decision": "features",
+    "value": "No login please",
+    "quote": "No login please"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-5": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "gym ke liye ek website",
+    "quote": "gym ke liye ek website"
+   },
+   {
+    "decision": "features",
+    "value": "Trainers ki photos dikhani hai",
+    "quote": "Trainers ki photos dikhani hai"
+   },
+   {
+    "decision": "features",
+    "value": "fees dikhani hai",
+    "quote": "fees dikhani hai"
+   },
+   {
+    "decision": "budget",
+    "value": "20 hazaar",
+    "quote": "20 hazaar"
+   },
+   {
+    "decision": "deadline",
+    "value": "15 din mein",
+    "quote": "15 din mein"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-6": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "landing page",
+    "quote": "landing page"
+   },
+   {
+    "decision": "features",
+    "value": "sign up form",
+    "quote": "sign up form"
+   },
+   {
+    "decision": "features",
+    "value": "countdown timer",
+    "quote": "countdown timer"
+   },
+   {
+    "decision": "deadline",
+    "value": "12 February",
+    "quote": "12 February"
+   },
+   {
+    "decision": "style",
+    "value": "navy and orange",
+    "quote": "navy and orange"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-7": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "clinic website",
+    "quote": "clinic website"
+   },
+   {
+    "decision": "features",
+    "value": "request an appointment",
+    "quote": "request an appointment"
+   },
+   {
+    "decision": "hosting",
+    "value": "GoDaddy",
+    "quote": "GoDaddy"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-8": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "portfolio website",
+    "quote": "portfolio website"
+   },
+   {
+    "decision": "pages",
+    "value": "4 pages max",
+    "quote": "4 pages max"
+   },
+   {
+    "decision": "content",
+    "value": "all the photos",
+    "quote": "all the photos"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-9": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "site",
+    "quote": "site"
+   },
+   {
+    "decision": "features",
+    "value": "donate",
+    "quote": "donate"
+   },
+   {
+    "decision": "features",
+    "value": "read our stories",
+    "quote": "read our stories"
+   },
+   {
+    "decision": "approvals",
+    "value": "My director must approve the design",
+    "quote": "My director must approve the design"
+   },
+   {
+    "decision": "hosting",
+    "value": "don't have a domain yet",
+    "quote": "don't have a domain yet"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-10": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   },
+   {
+    "decision": "features",
+    "value": "Menu",
+    "quote": "Menu"
+   },
+   {
+    "decision": "features",
+    "value": "location",
+    "quote": "location"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-11": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "dashboard",
+    "quote": "dashboard"
+   },
+   {
+    "decision": "features",
+    "value": "shows daily sales",
+    "quote": "shows daily sales"
+   },
+   {
+    "decision": "features",
+    "value": "lets managers download reports",
+    "quote": "lets managers download reports"
+   },
+   {
+    "decision": "done",
+    "value": "all 5 branches can log in and see their numbers",
+    "quote": "all 5 branches can log in and see their numbers"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-13": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website for our hostel",
+    "quote": "website for our hostel"
+   },
+   {
+    "decision": "features",
+    "value": "Students should see rooms and prices",
+    "quote": "Students should see rooms and prices"
+   },
+   {
+    "decision": "payments",
+    "value": "No online payment",
+    "quote": "No online payment"
+   },
+   {
+    "decision": "payments",
+    "value": "they pay at the desk",
+    "quote": "they pay at the desk"
+   },
+   {
+    "decision": "deadline",
+    "value": "by 1 June",
+    "quote": "by 1 June"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-2": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "app",
+    "quote": "an app"
+   },
+   {
+    "decision": "features",
+    "value": "homework reminders",
+    "quote": "homework reminders"
+   },
+   {
+    "decision": "features",
+    "value": "see their marks",
+    "quote": "see their marks"
+   },
+   {
+    "decision": "budget",
+    "value": "60,000",
+    "quote": "60,000"
+   },
+   {
+    "decision": "deadline",
+    "value": "before the new session in April",
+    "quote": "before the new session in April"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-12": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website for wedding photography business",
+    "quote": "website for wedding photography business"
+   },
+   {
+    "decision": "features",
+    "value": "Gallery",
+    "quote": "Gallery"
+   },
+   {
+    "decision": "features",
+    "value": "contact form",
+    "quote": "contact form"
+   },
+   {
+    "decision": "features",
+    "value": "WhatsApp button",
+    "quote": "WhatsApp button"
+   },
+   {
+    "decision": "budget",
+    "value": "15k",
+    "quote": "15k"
+   },
+   {
+    "decision": "budget",
+    "value": "40k",
+    "quote": "40k"
+   }
+  ],
+  "contradictions": [
+   {
+    "a": "Budget 15k",
+    "b": "budget can go to 40k"
+   }
+  ]
+ },
+ "labelled-14": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website like flipkart but small",
+    "quote": "website like flipkart but small"
+   },
+   {
+    "decision": "features",
+    "value": "10 products only",
+    "quote": "10 products only"
+   },
+   {
+    "decision": "brand",
+    "value": "we have no logo",
+    "quote": "we have no logo"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-15": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   },
+   {
+    "decision": "pages",
+    "value": "home, admissions, staff, gallery and contact",
+    "quote": "home, admissions, staff, gallery and contact"
+   },
+   {
+    "decision": "approvals",
+    "value": "The principal will approve everything",
+    "quote": "The principal will approve everything"
+   },
+   {
+    "decision": "deadline",
+    "value": "Monday",
+    "quote": "Monday"
+   },
+   {
+    "decision": "content",
+    "value": "Teachers will send the text",
+    "quote": "Teachers will send the text"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-16": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-17": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "a delivery app for our grocery store",
+    "quote": "a delivery app for our grocery store"
+   },
+   {
+    "decision": "features",
+    "value": "Customers track their order live",
+    "quote": "Customers track their order live"
+   },
+   {
+    "decision": "payments",
+    "value": "cards or cash on delivery",
+    "quote": "cards or cash on delivery"
+   },
+   {
+    "decision": "approvals",
+    "value": "Two rounds of changes",
+    "quote": "Two rounds of changes"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-18": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "NGO ke liye website",
+    "quote": "NGO ke liye website"
+   },
+   {
+    "decision": "features",
+    "value": "Donation ka option ho",
+    "quote": "Donation ka option ho"
+   },
+   {
+    "decision": "features",
+    "value": "Hindi aur English dono mein",
+    "quote": "Hindi aur English dono mein"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-19": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "website",
+    "quote": "website"
+   }
+  ],
+  "contradictions": []
+ },
+ "labelled-20": {
+  "points": [
+   {
+    "decision": "project",
+    "value": "single page website",
+    "quote": "single page website"
+   },
+   {
+    "decision": "pages",
+    "value": "Three pages",
+    "quote": "Three pages"
+   },
+   {
+    "decision": "pages",
+    "value": "home",
+    "quote": "home"
+   },
+   {
+    "decision": "pages",
+    "value": "about the book",
+    "quote": "about the book"
+   },
+   {
+    "decision": "pages",
+    "value": "buy",
+    "quote": "buy"
+   },
+   {
+    "decision": "deadline",
+    "value": "20 May",
+    "quote": "20 May"
+   },
+   {
+    "decision": "features",
+    "value": "buy the book on Amazon",
+    "quote": "buy the book on Amazon"
+   }
+  ],
+  "contradictions": [
+   {
+    "a": "single page website",
+    "b": "Three pages"
+   }
+  ]
+ }
+}

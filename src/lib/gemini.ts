@@ -16,6 +16,23 @@ export const suggestionsSchema = z.object({
   contradictions: z.array(z.object({ a: z.string().min(1).max(400), b: z.string().min(1).max(400) })).max(10),
 });
 
+/**
+ * What we ask Google for. It has no length limits because Google does not support them.
+ * suggestionsSchema above still enforces our limits on what comes back.
+ */
+const text = { type: "string" };
+const RESPONSE_SCHEMA = {
+  type: "object",
+  properties: {
+    points: {
+      type: "array",
+      items: { type: "object", properties: { decision: { type: "string", enum: [...DECISION_IDS] }, value: text, quote: text }, required: ["decision", "value", "quote"] },
+    },
+    contradictions: { type: "array", items: { type: "object", properties: { a: text, b: text }, required: ["a", "b"] } },
+  },
+  required: ["points", "contradictions"],
+};
+
 export type SuggestionsPayload = z.infer<typeof suggestionsSchema>;
 
 const INSTRUCTIONS = `You read one message from a client who wants a website, app or similar project.
@@ -48,7 +65,7 @@ export async function suggestWithGemini(text: string, signal: AbortSignal): Prom
       model: process.env.GEMINI_MODEL || "gemini-3.5-flash-lite",
       system_instruction: INSTRUCTIONS,
       input: `Client message:\n<message>\n${text}\n</message>`,
-      response_format: { type: "text", mime_type: "application/json", schema: z.toJSONSchema(suggestionsSchema) },
+      response_format: { type: "text", mime_type: "application/json", schema: RESPONSE_SCHEMA },
       // Google keeps requests by default. We ask it not to.
       store: false,
     },

@@ -76,6 +76,11 @@ for (const [name, marker] of [["fails", "[broken-ai]"], ["is out of quota", "[qu
   });
 }
 
+test("tries again when Google is busy", async ({ page }, info) => {
+  await review(page, `[busy-once] ${info.project.name} website for our bakery. We have our logo.`, AI);
+  await expect(page.getByText("Read by AI, then checked by our rules.")).toBeVisible();
+});
+
 test("still works when the network drops", async ({ page }) => {
   await page.goto(`${NO_KEY}/app`);
   await page.route("**/api/suggest", (r) => r.abort());

@@ -10,6 +10,9 @@ const NOT_YET = /\b(do not|don'?t|haven'?t|have not|no|nahi|nahin)\b[^.,;]*\b(ha
 /** "HR approves each request" is something the product does, not who signs off our work. */
 const APPROVES_SOMETHING_ELSE = /\bapprov\w*\s+((each|every|the|all|new|their|any)\s+)*(requests?|leaves?|orders?|applications?|users?|bookings?|posts?|comments?|members?|listings?|expenses?|payments?)\b/i;
 
+/** "We sell handmade bags" is background and "the menu is old" is a complaint. Neither asks for a feature. */
+const NOT_ASKED_FOR = /^(we|i) (sell|run|own|make|are|offer|have been|started|bake|teach)\b|\b(is|are|looks?|feels?|seems?) (very |too |so |really |quite )?(old|outdated|broken|slow|ugly|bad|confusing|messy)\b|\bfinds? (it|this|that) (hard|difficult|confusing|tricky)\b/i;
+
 /** The clause that holds a span, widened by a neighbour that is only a hedge, such as "if possible,". */
 function contextOf(text: string, span: Span) {
   const all = clauses(text);
@@ -78,6 +81,10 @@ export function runChecks(text: string, candidates: Candidate[], options: CheckO
     const words = plainQuotes(quote);
     if (!decision.cue.test(words) || (c.decision === "approvals" && APPROVES_SOMETHING_ELSE.test(words))) {
       reject("topic", `The quote does not mention ${decision.name.toLowerCase()}, so it stays an open question.`);
+      continue;
+    }
+    if (c.decision === "features" && NOT_ASKED_FOR.test(words)) {
+      reject("topic", "This describes the client or a problem. It does not ask for a feature.");
       continue;
     }
     const added = addedWords(c.value, quote);

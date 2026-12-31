@@ -53,6 +53,13 @@ describe("a wrong AI cannot get a guess into Confirmed", () => {
     expect(r.rejections[0].check).toBe("value");
   });
 
+  test("background and complaints are not features", () => {
+    const text = "We sell handmade bags. The menu is old. We need a website.";
+    const r = analyse(text, { points: ["We sell handmade bags", "The menu is old"].map((q) => ({ decision: "features" as const, value: q, quote: q })) });
+    expect(r.points.filter((p) => p.decision === "features")).toEqual([]);
+    expect(r.rejections).toHaveLength(2);
+  });
+
   test("vague words stay unclear even when the AI calls them a fact", () => {
     const r = run([{ decision: "style", value: "modern", quote: "modern" }, { decision: "deadline", value: "quickly", quote: "quickly" }]);
     for (const q of ["modern", "quickly"]) expect(r.points.find((p) => p.quote === q)?.label).toBe("unclear");
