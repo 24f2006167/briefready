@@ -9,8 +9,7 @@ A client writes "we need a modern website quickly" and wants a price. BriefReady
 
 **[Try it live](https://briefready-drab-pi.vercel.app)** · [See an example](https://briefready-drab-pi.vercel.app/app?sample=0) · [Read the final PDF](docs/BriefReady_Final_Hack2skill.pdf)
 
-Built by **Team Hack2skill** for the MeetAndHack Hackathon (BuildX), Round 2:
-**Shitanshu Chaurasiya** (team leader), **Ashish Kailash Yadav**, **Anup Gaud** and **Satyabrath Tiwari**.
+Built by **Team Hack2skill** for the MeetAndHack Hackathon (BuildX), Round 2.
 
 [![The BriefReady landing page](docs/images/landing.png)](https://briefready-drab-pi.vercel.app)
 
