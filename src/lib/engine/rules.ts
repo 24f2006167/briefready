@@ -25,6 +25,9 @@ const FEATURE_NOUN =
 const FEATURE_VERB =
   /\b(shows?|displays?|lists?|order|book|buy|upload|download|search|filter|track|register|subscribe|donate|compare|view|see|browse|manage|add|edit|submit|share|rate|message|reserve|cancel|apply|enrol|enroll|dikhana|dikhani|dikhane|dikhe|read|check|request|dekh|order kar|book kar)\b/i;
 const REQUEST_WORD = /\b(should|must|needs?|want|wants|let|lets|allow|allows|can|could|able to|with|that|which|to|include|includes|including|add|have|has|chahiye|sake|sakein|sake[n]?|ho)\b/i;
+/** "Members book classes" asks for a feature. "Customers currently order by phone" only describes today. */
+const PEOPLE_DO = /^(our |the |my )?(customers?|users?|members?|visitors?|people|students?|patients?|guests?|parents?|clients?|teachers?|staff|admins?|drivers?|sellers?|buyers?)\s+\w+/i;
+const HAPPENS_NOW = /\b(now|currently|today|already|at the moment|these days|usually|by (phone|hand)|on (paper|phone)|abhi)\b/i;
 const NOT_A_REQUEST =
   /\b(let (me|us) know|tell me|send me|call me|contact me|get back|thanks?|thank you|regards|how much|what would|what will|how long|your (price|quote|rates?)|quotation|can you (send|share|tell|give)|could you (send|share|tell|give)|hope you|we (are|run|own|sell|make|offer) )/i;
 
@@ -154,7 +157,7 @@ export function extractWithRules(original: string): Candidate[] {
 
       if (NOT_A_REQUEST.test(words)) continue;
       const noun = FEATURE_NOUN.test(words);
-      const verb = FEATURE_VERB.test(words) && REQUEST_WORD.test(words);
+      const verb = FEATURE_VERB.test(words) && (REQUEST_WORD.test(words) || (PEOPLE_DO.test(words) && !HAPPENS_NOW.test(c.text)));
       // "see the timetable and book a class": the second half follows on from the first.
       const between = lastFeature ? text.slice(lastFeature.end, part.start) : "";
       const follows = !!lastFeature && /^\s*(,|and|or|&|aur|ya|,\s*(and|or|aur))\s*$/i.test(between) && words.split(/\s+/).length <= 8 && !NEW_SUBJECT.test(words);

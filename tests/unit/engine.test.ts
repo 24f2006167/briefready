@@ -70,6 +70,12 @@ describe("reading the message", () => {
       expect(analyse(t, null).points.some((p) => p.decision === "deadline")).toBe(false);
   });
 
+  test("what people do is a feature, unless it only describes today", () => {
+    const features = (m: string) => analyse(m, null).points.filter((p) => p.decision === "features").map((p) => p.quote);
+    expect(features("Need website for my gym. Members book classes.")).toEqual(["Members book classes"]);
+    expect(features("Need website for my gym. Members currently book by phone.")).toEqual([]);
+  });
+
   test("a hedge stays attached to what it is about", () => {
     for (const t of ["Website for our fest. I think we also need tickets.", "Website for our cafe. Maybe a gallery.", "Website for our cafe. A gallery, if possible.", "Website for our cafe. Shayad gallery bhi."])
       expect(analyse(t, null).points.filter((p) => p.decision === "features").map((p) => p.label), t).toEqual(["unclear"]);

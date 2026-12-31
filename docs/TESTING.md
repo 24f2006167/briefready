@@ -4,7 +4,7 @@ Last full run: 31 December 2026, on macOS with Google Chrome.
 
 | What | Result |
 | --- | --- |
-| Engine tests (Vitest) | 24 of 24 pass |
+| Engine tests (Vitest) | 25 of 25 pass |
 | Browser tests (Playwright), desktop and phone sizes | 39 pass, 1 skipped (the keyboard test is for desktop only) |
 | Automated accessibility checks (axe) | No problems found, down to 320 pixels wide |
 
